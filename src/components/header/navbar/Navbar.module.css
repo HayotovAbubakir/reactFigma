@@ -1,0 +1,26 @@
+.Navbar {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.logo {
+  height: 70px;
+}
+
+.leftContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.rightContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}

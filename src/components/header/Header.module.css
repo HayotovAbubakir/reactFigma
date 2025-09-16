@@ -1,0 +1,90 @@
+.Header {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("../../assets/Background-image-header.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: #fff;
+  padding: 0px 100px;
+}
+
+.headerContent {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+  gap: 550px;
+}
+
+.title {
+  width: 600px;
+  font-size: 47px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.infos {
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.rightContent {
+  margin-top: 160px;
+  position: relative;
+  right: 200px;
+}
+
+.priceContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.price h3 {
+  font-size: 22px;
+}
+
+.price p {
+  line-height: 1.2;
+}
+
+.categories {
+  margin-top: 50px;
+}
+
+.categories .category {
+  padding: 5px 10px;
+  display: inline-block;
+  background-color: #fff;
+  color: #000;
+  border-radius: 6px;
+  margin-left: 9px;
+  margin-bottom: 9px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+img {
+  cursor: pointer;
+}
+
+.boxMap {
+  height: 60px;
+  width: 240px;
+  background-color: #2489ff;
+  display: flex;
+  align-items: center;
+  border-radius: 32px;
+  padding-left: 3px;
+  gap: 10px;
+}
+
+i {
+  cursor: pointer;
+}

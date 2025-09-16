@@ -1,0 +1,85 @@
+.Footer {
+  max-height: 75vh;
+  width: 100%;
+  background-color: #3053b5;
+  position: relative;
+  top: 660vh;
+}
+
+.contactFooter {
+  width: 70%;
+  height: 130px;
+  background-color: #fff;
+  color: #35465e;
+  z-index: 24;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 60px;
+}
+
+.buttonZapis {
+  height: 55px;
+  width: 180px;
+  background-color: #2489ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.title {
+  text-align: justify;
+}
+
+input {
+  width: 250px;
+  height: 50px;
+  border: none;
+  border-radius: 6px;
+  padding-left: 25px;
+  background-color: #f2f2f2;
+}
+
+input::placeholder {
+  padding-left: 25px;
+}
+
+.logo {
+  height: auto;
+  width: 40px;
+}
+
+.containers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 10px 5px 160px;
+  gap: 50px;
+  margin-top: -450px;
+  color: #fff;
+  text-align: justify;
+}
+
+.leftContent {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.centerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.centerContent .topContent {
+  display: flex;
+  gap: 20px;
+}
+
+.centerContent .topContent .icons {
+  display: flex;
+  gap: 10px;
+}
